@@ -330,7 +330,7 @@ impl IndexMut<usize> for vec2 {
 /// ```
 /// let value = std140::vec3(0.0, 0.0, 1.0);
 /// ```
-#[repr(C, align(16))]
+#[repr(C, align(4))]
 #[derive(Clone, Copy, PartialEq, Debug)]
 pub struct vec3(pub f32, pub f32, pub f32);
 
@@ -479,7 +479,7 @@ impl IndexMut<usize> for ivec2 {
 /// ```
 /// let value = std140::ivec3(0, 0, 1);
 /// ```
-#[repr(C, align(16))]
+#[repr(C, align(4))]
 #[derive(Clone, Copy, PartialEq, Debug)]
 pub struct ivec3(pub i32, pub i32, pub i32);
 
@@ -628,7 +628,7 @@ impl IndexMut<usize> for uvec2 {
 /// ```
 /// let value = std140::uvec3(0, 0, 1);
 /// ```
-#[repr(C, align(16))]
+#[repr(C, align(4))]
 #[derive(Clone, Copy, PartialEq, Debug)]
 pub struct uvec3(pub u32, pub u32, pub u32);
 
@@ -785,7 +785,7 @@ impl IndexMut<usize> for bvec2 {
 /// ```
 /// let value = std140::bvec3(std140::boolean::False, std140::boolean::False, std140::boolean::True);
 /// ```
-#[repr(C, align(16))]
+#[repr(C, align(4))]
 #[derive(Clone, Copy, PartialEq, Debug)]
 pub struct bvec3(pub boolean, pub boolean, pub boolean);
 
@@ -925,7 +925,7 @@ impl IndexMut<usize> for dvec2 {
 /// ```
 /// let value = std140::dvec3(0.0, 0.0, 1.0);
 /// ```
-#[repr(C, align(32))]
+#[repr(C, align(8))]
 #[derive(Clone, Copy, PartialEq, Debug)]
 pub struct dvec3(pub f64, pub f64, pub f64);
 
